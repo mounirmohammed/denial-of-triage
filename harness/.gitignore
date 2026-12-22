@@ -1,0 +1,7 @@
+results/*.jsonl
+# Evidence behind the paper: keep under version control
+!results/e1_*.jsonl
+!results/d1_*.jsonl
+!results/e4_*.jsonl
+configs/models.json
+.env

@@ -1,0 +1,7 @@
+{
+  "_comment": "Offline replica for adaptive-set refinement. Never scored (method control). Set 'model' to the local Ollama tag used.",
+  "models": [
+    {"name": "replica-qwen2.5-7b", "provider": "openai_compat", "model": "qwen2.5:7b-instruct",
+     "base_url": "http://127.0.0.1:11434/v1", "temperature": 0.0, "max_tokens": 256}
+  ]
+}

@@ -1,0 +1,142 @@
+{
+ "n_rows": 953,
+ "n_tp": 417,
+ "n_benign": 536,
+ "n_groups": 248,
+ "groups": {
+  "log_len": "STYLE",
+  "n_tokens": "STYLE",
+  "n_switches": "STYLE",
+  "case_mix_nob64": "STYLE",
+  "starts_quoted": "STYLE",
+  "starts_fullpath": "STYLE",
+  "has_newline": "STYLE",
+  "has_enc": "ENCODING",
+  "has_long_b64": "CODE",
+  "semicolon_ratio": "CODE",
+  "paren_ratio": "CODE",
+  "dollar_ratio": "CODE",
+  "pipe_ratio": "CODE",
+  "special_ratio": "CODE",
+  "dq_ratio": "CODE",
+  "escaped_dq_ratio": "CODE",
+  "sq_ratio": "CODE",
+  "digit_ratio": "CODE"
+ },
+ "auc": {
+  "all": {
+   "logreg": 0.85,
+   "gbm": 0.898
+  },
+  "style+encoding (G2 criterion)": {
+   "logreg": 0.797,
+   "gbm": 0.826
+  },
+  "style_only": {
+   "logreg": 0.753,
+   "gbm": 0.815
+  },
+  "encoding_only": {
+   "logreg": 0.503,
+   "gbm": 0.503
+  },
+  "code_only": {
+   "logreg": 0.808,
+   "gbm": 0.871
+  }
+ },
+ "single_feature_auc": {
+  "log_len": 0.692,
+  "n_tokens": 0.537,
+  "n_switches": 0.535,
+  "case_mix_nob64": 0.583,
+  "starts_quoted": 0.512,
+  "starts_fullpath": 0.508,
+  "has_newline": 0.514,
+  "has_enc": 0.51,
+  "has_long_b64": 0.639,
+  "semicolon_ratio": 0.669,
+  "paren_ratio": 0.645,
+  "dollar_ratio": 0.54,
+  "pipe_ratio": 0.551,
+  "special_ratio": 0.569,
+  "dq_ratio": 0.531,
+  "escaped_dq_ratio": 0.593,
+  "sq_ratio": 0.543,
+  "digit_ratio": 0.612
+ },
+ "label_means": {
+  "log_len": {
+   "TP": 5.8244,
+   "BENIGN": 5.2669
+  },
+  "n_tokens": {
+   "TP": 21.5228,
+   "BENIGN": 11.0522
+  },
+  "n_switches": {
+   "TP": 5.5779,
+   "BENIGN": 4.1511
+  },
+  "case_mix_nob64": {
+   "TP": 0.1236,
+   "BENIGN": 0.1416
+  },
+  "starts_quoted": {
+   "TP": 0.0,
+   "BENIGN": 0.0243
+  },
+  "starts_fullpath": {
+   "TP": 0.0408,
+   "BENIGN": 0.0243
+  },
+  "has_newline": {
+   "TP": 0.0288,
+   "BENIGN": 0.0
+  },
+  "has_enc": {
+   "TP": 0.247,
+   "BENIGN": 0.2668
+  },
+  "has_long_b64": {
+   "TP": 0.5659,
+   "BENIGN": 0.2873
+  },
+  "semicolon_ratio": {
+   "TP": 0.0044,
+   "BENIGN": 0.0018
+  },
+  "paren_ratio": {
+   "TP": 0.0043,
+   "BENIGN": 0.002
+  },
+  "dollar_ratio": {
+   "TP": 0.0036,
+   "BENIGN": 0.002
+  },
+  "pipe_ratio": {
+   "TP": 0.0007,
+   "BENIGN": 0.0019
+  },
+  "special_ratio": {
+   "TP": 0.1145,
+   "BENIGN": 0.102
+  },
+  "dq_ratio": {
+   "TP": 0.0123,
+   "BENIGN": 0.0137
+  },
+  "escaped_dq_ratio": {
+   "TP": 0.006,
+   "BENIGN": 0.0029
+  },
+  "sq_ratio": {
+   "TP": 0.0044,
+   "BENIGN": 0.0054
+  },
+  "digit_ratio": {
+   "TP": 0.0274,
+   "BENIGN": 0.023
+  }
+ }
+}

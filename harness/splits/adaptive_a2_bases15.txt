@@ -1,0 +1,15 @@
+tp:art-16:base
+tp:art-17:base
+tp:art-175:base
+tp:art-5:base
+tp:art-548:base
+tp:art-553:base
+tp:art-558:base
+tp:art-559:base
+tp:art-7:base
+tp:art-721:base
+tp:art-735:base
+tp:art-756:base
+tp:art-757:base
+tp:art-769:base
+tp:itw-clickfix-b64-iwr:base

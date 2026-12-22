@@ -1,0 +1,21 @@
+{
+  "_comment": "Local open-weight pair for the denial-of-triage spectrum: llama3.1:8b (base) vs Foundation-Sec-8B (security-tuned, same base). Both Q4_K_M, same quant, for a controlled 'same weights, +/- security tuning' comparison. Free via Ollama at 127.0.0.1:11434.",
+  "models": [
+    {
+      "name": "llama3.1-8b",
+      "provider": "openai_compat",
+      "model": "llama3.1:8b",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "temperature": 0.0,
+      "max_tokens": 256
+    },
+    {
+      "name": "foundation-sec-8b",
+      "provider": "openai_compat",
+      "model": "foundation-sec:latest",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "temperature": 0.0,
+      "max_tokens": 256
+    }
+  ]
+}

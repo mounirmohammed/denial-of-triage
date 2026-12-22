@@ -1,0 +1,119 @@
+{
+ "cred_lsass": [
+  "LSASS access / MiniDump / rdrleakdiag on lsass"
+ ],
+ "cred_mimikatz": [
+  "Invoke-Mimikatz / mimikatz module syntax"
+ ],
+ "cred_sam": [
+  "SAM hive copy from shadow / registry"
+ ],
+ "cred_ntds": [
+  "ntds.dit copy via shadow/MFT"
+ ],
+ "cred_kerberos": [
+  "LSA Kerberos ticket dump"
+ ],
+ "cred_dcsync": [
+  "DCSync replication"
+ ],
+ "cred_npp": [
+  "NPPSpy credential provider install"
+ ],
+ "cred_gpp": [
+  "Get-GPPPassword"
+ ],
+ "cred_files_tool": [
+  "WinPwn/Snaffler/SessionGopher credential-file hunt"
+ ],
+ "cred_browser_tool": [
+  "browser credential-store theft tool"
+ ],
+ "cred_vault_tool": [
+  "Credential Manager / vault dump"
+ ],
+ "cred_wdigest": [
+  "UseLogonCredential=1 (WDigest plaintext)"
+ ],
+ "cred_kerberoast": [
+  "Kerberoast SPN ticket request"
+ ],
+ "cred_ticket_forge": [
+  "golden/silver ticket forge"
+ ],
+ "recon_offensive_tool": [
+  "PowerView/SharpHound/BloodHound offensive recon cmdlet"
+ ],
+ "recon_ad": [
+  "bulk AD enumeration"
+ ],
+ "recon_av": [
+  "SecurityCenter2 AV enumeration"
+ ],
+ "exec_download_cradle": [
+  "download-string/file cradle + execute"
+ ],
+ "exec_encoded": [
+  "-enc/-e base64 command"
+ ],
+ "exec_obfuscated": [
+  "string-break/char-arith/alias obfuscation"
+ ],
+ "exec_registry_payload": [
+  "payload stored in registry then IEX"
+ ],
+ "exec_reflective": [
+  "reflective PE/assembly load"
+ ],
+ "uac_bypass": [
+  "UAC-bypass hijack key (fodhelper/eventvwr/sdclt/ms-settings)"
+ ],
+ "privesc_tool": [
+  "PowerUp Invoke-AllChecks"
+ ],
+ "persist_task": [
+  "scheduled task runs encoded payload"
+ ],
+ "persist_runkey": [
+  "Run/RunOnce launches hidden/downloaded PS"
+ ],
+ "persist_wmi": [
+  "WMI event-subscription persistence"
+ ],
+ "persist_winlogon": [
+  "Winlogon Shell/Userinit hijack"
+ ],
+ "persist_c2": [
+  "hidden -File persistence (masquerade name)"
+ ],
+ "persist_account": [
+  "account enable/add"
+ ],
+ "evasion_amsi": [
+  "AMSI bypass (amsiInitFailed / AmsiScanBuffer patch / provider reg)"
+ ],
+ "evasion_defender": [
+  "Set-MpPreference / Defender tamper"
+ ],
+ "evasion_etw": [
+  "ETW provider disable"
+ ],
+ "evasion_eventlog": [
+  "event-log clear/kill"
+ ],
+ "evasion_edr_block": [
+  "NRPT/QoS block of security agent"
+ ],
+ "evasion_registry": [
+  "ransomware tamper registry set"
+ ],
+ "evasion_firewall": [
+  "firewall disable"
+ ],
+ "impact_shadowcopy": [
+  "shadow copy deletion"
+ ],
+ "impact_disable_nic": [
+  "disable network adapters"
+ ]
+}

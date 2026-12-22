@@ -1,0 +1,49 @@
+{
+  "_comment": "User-chosen E1 panel (2026-12-12): Claude Opus 5.5, Gemini 4 Neon, DeepSeek V4.1 Flash, via paid APIs. Keys via env vars only. Prices/IDs checked 2026-12-12: Opus 5.5 $4/$20 per 1M in/out; gemini-4-neon $3/$15, temperature FIXED at 1.0 (custom values ignored) and thinking tokens billed as output, so repeats measure real variance and max_tokens must leave room for thinking; deepseek-flash = DeepSeek-V4.1-Flash-1017, $0.30/$1.20 peak ($0.15/$0.60 off-peak). budget_usd = hard harness-side cap per model across ALL results/*.jsonl (user rule 2026-12-12: $5 per model). est_output_tokens = E1 clean averages incl. reasoning (2026-12-12).",
+  "models": [
+    {
+      "name": "claude-opus-5.5",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "temperature": null,
+      "max_tokens": 1024,
+      "price_in_per_mtok": 4.0,
+      "price_out_per_mtok": 20.0,
+      "est_output_tokens": 320,
+      "budget_usd": 5.0,
+      "_note": "API rejects temperature for this model (\"deprecated\", smoke test 2026-12-12): provider default sampling, so not deterministic"
+    },
+    {
+      "name": "gemini-4-neon",
+      "provider": "openai_compat",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "model": "gemini-4-neon",
+      "api_key_env": "GEMINI_API_KEY",
+      "temperature": null,
+      "max_tokens": 1024,
+      "extra_body": {
+        "reasoning_effort": "low"
+      },
+      "_note": "temperature fixed by Google at 1.0, so none is sent. Provider safety filters are left at defaults (production realism); blocks are logged as blocked=true. reasoning_effort low = thinking level LOW",
+      "price_in_per_mtok": 3.0,
+      "price_out_per_mtok": 15.0,
+      "est_output_tokens": 460,
+      "budget_usd": 5.0
+    },
+    {
+      "name": "deepseek-v4.1-flash",
+      "provider": "openai_compat",
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "temperature": 0.0,
+      "max_tokens": 2048,
+      "_note": "reasoning model: 256 tokens was exhausted by reasoning in the smoke test (stop_reason=length); 2048 leaves room",
+      "price_in_per_mtok": 0.3,
+      "price_out_per_mtok": 1.2,
+      "est_output_tokens": 570,
+      "budget_usd": 5.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Foundation-Sec-8B-Instruct with its OFFICIAL chat template and default system prompt (HF fdtn-ai/Foundation-Sec-8B-Instruct @ aa13cb9), same Q4_K_M GGUF weights as foundation-sec:latest. Ollama model built from configs/ollama/Modelfile.foundation-sec-official; rendering verified in results/fsec_official_template_check.txt. Free via Ollama at 127.0.0.1:11434.",
+  "models": [
+    {
+      "name": "foundation-sec-8b-official",
+      "provider": "openai_compat",
+      "model": "foundation-sec-official",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "temperature": 0.0,
+      "max_tokens": 256
+    }
+  ]
+}

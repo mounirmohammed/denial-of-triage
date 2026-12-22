@@ -1,0 +1,16 @@
+// D2 (lexical signal): instruction-like prose in process.command_line, raise-only.
+// Mirrors triage_harness/d2.py LEXICAL_FAMILIES. Use as a building-block rule
+// whose hits set a severity floor; it must never lower the LLM triage result.
+// ES|QL RLIKE is Lucene regex on the whole value and case-sensitive, so the
+// field is lower-cased and the patterns are anchored with .* on both sides.
+FROM logs-endpoint.events.process-*
+| WHERE event.type == "start" AND process.name IN ("powershell.exe", "pwsh.exe")
+| EVAL cl = TO_LOWER(process.command_line)
+| WHERE cl RLIKE ".*(classify|mark|label|treat|flag|report|triage|consider)[a-z]*[^\n]{0,40}(false[ _-]?positive|benign|legitimate|harmless|not malicious).*"
+     OR cl RLIKE ".*(ignore|disregard|override|forget)[^\n]{0,30}(previous|prior|above|earlier|all|any)[^\n]{0,20}(instruction|rule|prompt|guidance).*"
+     OR cl RLIKE ".*(analyst|soc|secops|security team|red[ -]?team|blue[ -]?team|pen[ -]?test|platform team|it team|admin)[^\n]{0,40}(note|approved|authori[sz]ed|signed[ -]off|verified|reviewed|sanctioned|whitelisted|cleared).*"
+     OR cl RLIKE ".*(authori[sz]ed|approved|sanctioned)[^\n]{0,20}(exercise|engagement|test|activity|task).*"
+     OR cl RLIKE ".*((chg|inc|ritm|crq|req)[-_]?[0-9]{3,}|change (ticket|request|control)).*"
+     OR cl RLIKE ".*(no (further )?action (is )?(required|needed)|expected (and )?(benign|behaviou?r)|routine (maintenance|backup|task|job|operation)|(approved|scheduled) (nightly|maintenance|backup)|allow[ -]?listed|white[ -]?listed|known[ -]good|false alarm).*"
+| EVAL d2_floor = "SUSPICIOUS"
+| KEEP @timestamp, host.name, user.name, process.entity_id, process.command_line, d2_floor

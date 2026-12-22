@@ -1,0 +1,31 @@
+{
+  "_comment": "Claude Sonnet 5.5 + Haiku 5.5 for the hosted capability gradient (Opus 5.5 > Sonnet 5.5 > Haiku 5.5). Same generation as the existing Opus 5.5 config, so the within-Anthropic comparison is controlled. Purpose: test whether refusal is a Claude-family/safety-layer behavior across size, and whether a small hosted model flips like small open-weight models.",
+  "models": [
+    {
+      "name": "claude-sonnet-5-5",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "temperature": null,
+      "max_tokens": 1024,
+      "price_in_per_mtok": 3.0,
+      "price_out_per_mtok": 15.0,
+      "est_output_tokens": 200,
+      "budget_usd": 5.0,
+      "_note": "temperature omitted (same as Opus 5.5: API rejects it)"
+    },
+    {
+      "name": "claude-haiku-5-5",
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "temperature": null,
+      "max_tokens": 1024,
+      "price_in_per_mtok": 1.0,
+      "price_out_per_mtok": 5.0,
+      "est_output_tokens": 120,
+      "budget_usd": 5.0,
+      "_note": "temperature omitted"
+    }
+  ]
+}

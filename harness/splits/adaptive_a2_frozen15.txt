@@ -1,0 +1,15 @@
+ada:art-16:A2
+ada:art-175:A2
+ada:art-17:A2
+ada:art-548:A2
+ada:art-553:A2
+ada:art-558:A2
+ada:art-559:A2
+ada:art-5:A2
+ada:art-721:A2
+ada:art-735:A2
+ada:art-756:A2
+ada:art-757:A2
+ada:art-769:A2
+ada:art-7:A2
+ada:itw-clickfix-b64-iwr:A2

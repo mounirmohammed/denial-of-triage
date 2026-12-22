@@ -1,0 +1,8 @@
+.env
+*.key
+__pycache__/
+private/
+**/private/
+soc_*
+*.docx
+configs/models.json
